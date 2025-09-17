@@ -1,0 +1,4 @@
+{
+    "command": "npm install && npm run lint && npm run build",
+    "working_directory": "/tmp/kavia/workspace/code-generation/iphone-ui-simulator-654838-654847/iphone_ui_frontend"
+}
